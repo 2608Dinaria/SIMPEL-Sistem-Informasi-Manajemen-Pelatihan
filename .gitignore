@@ -1,0 +1,58 @@
+# Dependencies
+/vendor/
+
+# Sensitive configuration (contains DB & SMTP credentials)
+/config/config.php
+
+# Environment & local config files
+.env
+.env.local
+.env.*.local
+
+# User-uploaded & runtime files (keep folder structure via .gitkeep)
+/uploads/*
+!/uploads/berkas/
+!/uploads/logo_perusahaan/
+!/uploads/pelatihan/
+!/uploads/pendaftaran/
+!/uploads/sertifikat/
+!/uploads/signatures/
+/uploads/berkas/*
+!/uploads/berkas/.gitkeep
+/uploads/logo_perusahaan/*
+!/uploads/logo_perusahaan/.gitkeep
+/uploads/pelatihan/*
+!/uploads/pelatihan/.gitkeep
+/uploads/pendaftaran/*
+!/uploads/pendaftaran/pas_foto/
+!/uploads/pendaftaran/scan_ijazah/
+!/uploads/pendaftaran/scan_ktp/
+/uploads/pendaftaran/pas_foto/*
+!/uploads/pendaftaran/pas_foto/.gitkeep
+/uploads/pendaftaran/scan_ijazah/*
+!/uploads/pendaftaran/scan_ijazah/.gitkeep
+/uploads/pendaftaran/scan_ktp/*
+!/uploads/pendaftaran/scan_ktp/.gitkeep
+/uploads/sertifikat/*
+!/uploads/sertifikat/.gitkeep
+/uploads/signatures/*
+!/uploads/signatures/.gitkeep
+
+# User uploaded profile photos in img/
+/img/profile_*
+
+# Logs, cache, and temp files
+*.log
+*.tmp
+*.bak
+*.backup
+*.cache
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

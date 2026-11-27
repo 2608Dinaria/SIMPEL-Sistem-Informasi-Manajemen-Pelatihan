@@ -1,0 +1,12 @@
+# Blokir akses langsung ke config.php dari browser
+# File ini melindungi config.php agar tidak bisa diakses langsung via URL
+
+<Files "config.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Jika menggunakan Apache 2.4+, gunakan syntax ini:
+# <Files "config.php">
+#     Require all denied
+# </Files>

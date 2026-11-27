@@ -1,0 +1,10 @@
+# Tambahan keamanan untuk folder config
+# Blokir listing direktori
+
+Options -Indexes
+
+# Blokir akses ke file sensitif
+<FilesMatch "\.(env|log|sql|bak|backup)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
